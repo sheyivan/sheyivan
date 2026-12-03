@@ -17,10 +17,15 @@
 - **Multiempresa**: arquitectura multi-tenant con `django-tenants`, **un schema de PostgreSQL por empresa** para aislar los datos de cada cliente.
 - **En producción con clientes reales**.
 - **Despliegue en Railway** con ambientes separados de **staging** y **producción**.
+- **Pruebas automatizadas con pytest** (con cobertura) que corren en **GitHub Actions** sobre PostgreSQL en cada push; Railway espera a que pasen antes de desplegar en staging o producción.
 - **Stack**: Python, Django/DRF, PostgreSQL, Redis, Celery, React, Docker, Cloudflare.
 
 🔎 **Demo en vivo:** [ferreteria.staging.salomon-ec.com](https://ferreteria.staging.salomon-ec.com/)
-> ⚠️ Es un **ambiente de pruebas (staging)**: los datos son de ejemplo y puede reiniciarse o cambiar sin aviso. Si necesitas acceso, escríbeme.
+> ⚠️ Es un **ambiente de pruebas (staging)**: los datos son de ejemplo, la facturación apunta al **ambiente de pruebas del SRI** y puede reiniciarse o cambiar sin aviso.
+>
+> 🔑 Credenciales de solo lectura disponibles a solicitud o en mi postulación.
+>
+> 👁️ El sistema tiene más opciones de las que verás en la demo: por seguridad, al usuario demo se le han restringido ciertas funciones (configuración de la empresa, firma electrónica, usuarios y permisos, y cualquier acción de crear, modificar o eliminar).
 
 > 🔒 El código fuente es **privado** por tratarse de un producto comercial. Con gusto muestro la arquitectura y partes del código en una entrevista.
 
@@ -40,11 +45,19 @@ Sistema de **gestión de reservas** para un centro de eventos.
 - Integración con **WhatsApp** para la comunicación con clientes.
 - Integración con **Google Calendar** para sincronizar las reservas.
 
+<!-- Captura de Pool Manager: agrega img/pool-manager.png y quita esta línea y la de cierre
+<p align="center"><img src="img/pool-manager.png" alt="PCLAB Pool Manager" width="70%"></p>
+-->
+
 ### API de procesamiento de documentos con IA
 API para **extracción y análisis automatizado de documentos** usando inteligencia artificial.
 - **Django** como base de la API.
 - Procesamiento asíncrono con **Celery** y **Redis**.
 - Soporte para **varios proveedores de IA**, intercambiables según el caso de uso.
+
+<!-- Captura de la API de documentos: agrega img/api-documentos.png y quita esta línea y la de cierre
+<p align="center"><img src="img/api-documentos.png" alt="API de procesamiento de documentos con IA" width="70%"></p>
+-->
 
 ---
 
