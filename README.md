@@ -23,7 +23,17 @@
 🔎 **Demo en vivo:** [ferreteria.staging.salomon-ec.com](https://ferreteria.staging.salomon-ec.com/)
 > ⚠️ Es un **ambiente de pruebas (staging)**: los datos son de ejemplo, la facturación apunta al **ambiente de pruebas del SRI** y puede reiniciarse o cambiar sin aviso.
 >
-> 🔑 Credenciales de solo lectura disponibles a solicitud o en mi postulación.
+> 🔑 **Acceso de solo lectura**
+>
+> | | |
+> |---|---|
+> | Usuario | `demo` |
+> | Contraseña | `DEMO123456` (en mayúsculas) |
+>
+> **Pasos para entrar:**
+> 1. Abre [ferreteria.staging.salomon-ec.com](https://ferreteria.staging.salomon-ec.com/).
+> 2. Ingresa el usuario y la contraseña de arriba y entra al sistema.
+> 3. Recorre el panel principal, **Facturación** (ventas, punto de venta, notas de crédito, proformas, clientes), **Inventario** (productos, kardex, existencias), **Cartera** y **Reportes**.
 >
 > 👁️ El sistema tiene más opciones de las que verás en la demo: por seguridad, al usuario demo se le han restringido ciertas funciones (configuración de la empresa, firma electrónica, usuarios y permisos, y cualquier acción de crear, modificar o eliminar).
 
